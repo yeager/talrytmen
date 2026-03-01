@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Speech Rhythm
+Name[sv]=Talrytmen
+GenericName=Speech Rhythm
+Comment=Speech rhythm and prosody training for verbal dyspraxia
+Comment[sv]=Träna talrytm och prosodi vid verbal dyspraxi
+Exec=talrytmen
+Icon=se.danielnylander.talrytmen
+Terminal=false
+Categories=GNOME;GTK;Education;Accessibility;Autismappar
+Keywords=autism;dyspraxia;speech;therapy;accessibility;children;
+Keywords[sv]=autism;dyspraxi;tal;terapi;tillgänglighet;barn;

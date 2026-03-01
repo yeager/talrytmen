@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: talrytmen 0.1.0\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Speech Rhythm"
+msgstr ""
+
+msgid "Speech rhythm and prosody training for verbal dyspraxia"
+msgstr ""
+
+msgid "Welcome to Speech Rhythm! Tap an activity to begin."
+msgstr ""
+
+msgid "Got it"
+msgstr ""
+
+msgid "You found a secret! Keep practicing!"
+msgstr ""
+
+msgid "OK"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Practice"
+msgstr ""
+
+msgid "Start a practice session"
+msgstr ""
+
+msgid "Progress"
+msgstr ""
+
+msgid "View your progress"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Adjust difficulty and preferences"
+msgstr ""
