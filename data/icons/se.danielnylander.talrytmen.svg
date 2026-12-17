@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="16" fill="#3584e4"/><text x="64" y="80" text-anchor="middle" font-size="48" fill="white">🗣️</text></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Speech rhythm and timing</title>
+  <defs><linearGradient id="background" x2="0" y2="1"><stop stop-color="#eb9d41"/><stop offset="1" stop-color="#ba6322"/></linearGradient></defs>
+  <rect x="8" y="12" width="112" height="110" rx="25" fill="#ba6322"/>
+  <rect x="8" y="6" width="112" height="110" rx="25" fill="url(#background)"/>
+  <path d="m50 24-19 73h66L78 24Z" fill="#fff3d4"/><path d="M45 85h38M48 72h32M51 59h26" stroke="#e7bc78" stroke-width="3"/><path d="m63 85 23-45" stroke="#8e4d27" stroke-width="5" stroke-linecap="round"/><circle cx="84" cy="44" r="7" fill="#e3675c"/><rect x="29" y="96" width="70" height="11" rx="4" fill="#7b482b"/>
+</svg>
