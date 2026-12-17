@@ -4,7 +4,7 @@ gi.require_version('Adw', '1')
 from gi.repository import Gtk, Adw, GLib, Gdk, Gio
 import gettext, locale, os, json, random
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 APP_ID = "se.danielnylander.talrytmen"
 LOCALE_DIR = os.path.join(os.path.dirname(__file__), '..', '..', 'share', 'locale')
 if not os.path.isdir(LOCALE_DIR): LOCALE_DIR = "/usr/share/locale"

@@ -1,0 +1,12 @@
+{
+  "name": "talrytmen",
+  "version": "0.1.1",
+  "module": "talrytmen",
+  "python_path": ".",
+  "entry": "talrytmen.main:main",
+  "icon": "se.danielnylander.talrytmen",
+  "description": "Speech rhythm and prosody training for verbal dyspraxia",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}
